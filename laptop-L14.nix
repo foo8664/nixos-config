@@ -39,6 +39,7 @@
     firefox
     geogebra6
     keepassxc
+    killall
     libreoffice-qt
     lm_sensors
     proton-vpn
