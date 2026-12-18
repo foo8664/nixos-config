@@ -6,14 +6,14 @@
 
 {
   imports =
-    [ # Include the results of the hardware scan.
-      ./hardware-configuration.nix
-
-      # Include other files
-      ./users.nix
-      ./keymap.nix
-      ./battery.nix
-      ./block_ca.nix
+    [
+      # Include files
+      ./modules/users.nix
+      ./modules/sec/block_ca.nix
+      ./hosts/laptop-L14/keymap.nix
+      ./hosts/laptop-L14/battery.nix
+      ./hosts/laptop-L14/keymap.nix
+      ./hosts/laptop-L14/hardware-configuration.nix
     ];
 
   boot.loader.systemd-boot.enable = true;
