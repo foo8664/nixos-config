@@ -1,4 +1,4 @@
-{ lib, config, ... }:
+{ config, lib, ... }:
 
 {
   # Other modules should import unfree.nix and define their own options.unfreePkgs
