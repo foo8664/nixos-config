@@ -69,8 +69,6 @@
     wayland.enable = true;
   };
 
-  services.flatpak.enable = true;
-
   time.timeZone = "Brazil/East";
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
