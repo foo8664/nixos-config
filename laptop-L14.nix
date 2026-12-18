@@ -11,6 +11,7 @@
     ./modules/users.nix
     ./modules/games.nix
     ./modules/niri.nix
+    ./modules/sddm.nix
     ./modules/dev.nix
     ./modules/sec/block_ca.nix
     ./hosts/laptop-L14/keymap.nix
@@ -63,11 +64,6 @@
   services.pipewire = {
     enable = true;
     pulse.enable = true;
-  };
-
-  services.displayManager.sddm = {
-    enable = true;
-    wayland.enable = true;
   };
 
   time.timeZone = "Brazil/East";
