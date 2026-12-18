@@ -9,6 +9,8 @@
     [
       # Include files
       ./modules/users.nix
+      ./modules/niri.nix
+      ./modules/dev.nix
       ./modules/sec/block_ca.nix
       ./hosts/laptop-L14/keymap.nix
       ./hosts/laptop-L14/battery.nix
@@ -29,55 +31,9 @@
   # List packages installed in system profile.
   # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = with pkgs; [
-    # Rice/WM stuff
-    alacritty
-    swaybg
-    swaylock
-    fuzzel
-    waybar
-    xwayland-satellite
-    orchis-theme
-
-    # Docs and what not
-    man-pages
-    man-pages-posix
-
-    vimgolf
-
-    # Dev stuff
-    vim
-    neovim
-    tree-sitter
-    tmux
-    git
-    gnupg
-    pinentry-curses
-    gcc
-    binutils
-    gnumake
-    autoconf
-    valgrind
-    gdb
-    rustc
-    rustfmt
-    rust-analyzer
-    cargo
-    python3
-
-    pwntools
-    radare2
-    ghidra
-    ltrace
-    dnsmasq
-    qemu
-
     # Normal stuff I use
     fastfetch
-    silver-searcher
-    indent
     curl
-    bat
-    bc
     zip
     unzip
     file
@@ -86,9 +42,7 @@
     signal-desktop
     keepassxc
     syncthing
-    asciinema
     libreoffice-qt
-    libqalculate
     bluez
     wl-clipboard
     acpi
@@ -97,9 +51,8 @@
     xdg-user-dirs
     proton-vpn
     geogebra6
-    typst
-    marktext
 
+    # Not in dev stuff, for minecraft
     jdk
   ];
 
@@ -113,7 +66,6 @@
     "geogebra"
   ];
 
-  programs.niri.enable = true;
   programs.steam.enable = true;
   hardware.graphics = {
     enable = true;
@@ -159,12 +111,6 @@
       freetype
   ];
 
-  programs.gnupg.agent = {
-    enable = true;
-    pinentryPackage = pkgs.pinentry-curses;
-    enableSSHSupport = true;
-  };
-
   virtualisation.libvirtd.enable = true;
   programs.virt-manager.enable = true;
 
@@ -184,13 +130,6 @@
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
   nix.settings.auto-optimise-store = true;
-
-  documentation = {
-    doc.enable = true;
-    dev.enable = true;
-    man.enable = true;
-    enable = true;
-  };
 
   # DO NOT CHANGE!! NEVER!!
   system.stateVersion = "25.11";
