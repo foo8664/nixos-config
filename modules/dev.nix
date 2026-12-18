@@ -8,7 +8,6 @@
 
     # Workflow
     alacritty
-    neovim
     vimgolf
     tree-sitter
     tmux
@@ -50,6 +49,13 @@
     typst
     marktext
   ];
+
+  programs.neovim = {
+    defaultEditor = true;
+    vimAlias = true;
+    viAlias = true;
+    enable = true;
+  };
 
   programs.gnupg.agent = {
     enable = true;
