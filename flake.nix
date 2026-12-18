@@ -7,10 +7,9 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
   };
   outputs = inputs@{ self, nixpkgs, ... }: {
-    # NOTE: 'nixos' is the default hostname
     nixosConfigurations.laptop-L14 = nixpkgs.lib.nixosSystem {
       modules = [
-        ./configuration.nix
+        ./laptop-L14.nix
       ];
     };
   };

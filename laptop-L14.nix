@@ -45,6 +45,7 @@
     signal-desktop
     sioyek
     syncthing
+    tree
     unzip
     wl-clipboard
     xdg-user-dirs
