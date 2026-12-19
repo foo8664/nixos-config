@@ -14,7 +14,7 @@
         # not particularly important.
         #
         # In the future, I should probably implement this via specialArgs
-        command = "${pkgs.greetd.tuigreet}/bin/tuigreet --time --cmd niri";
+        command = "${pkgs.tuigreet}/bin/tuigreet --time --cmd niri";
         user = "diego";
       };
     };
