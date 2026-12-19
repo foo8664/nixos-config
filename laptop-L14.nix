@@ -11,8 +11,8 @@
     ./modules/users.nix
     ./modules/games.nix
     ./modules/niri.nix
-    ./modules/sddm.nix
     ./modules/dev.nix
+    ./modules/tuigreet.nix
     ./modules/sec/block_ca.nix
     ./hosts/laptop-L14/keymap.nix
     ./hosts/laptop-L14/battery.nix
