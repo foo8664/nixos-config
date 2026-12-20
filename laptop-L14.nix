@@ -13,6 +13,7 @@
     ./modules/niri.nix
     ./modules/dev.nix
     ./modules/tuigreet.nix
+    ./modules/note-taking.nix
     ./modules/sec/block_ca.nix
     ./hosts/laptop-L14/keymap.nix
     ./hosts/laptop-L14/battery.nix
