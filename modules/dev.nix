@@ -10,6 +10,7 @@
     alacritty
     vimgolf
     tree-sitter
+    tmux-sessionizer
     tmux
     git
     gnupg
