@@ -3,33 +3,33 @@
 {
   environment.systemPackages = with pkgs; [
     # Docs
-    man-pages
     man-pages-posix
+    man-pages
 
     # Workflow
+    tmux-sessionizer
+    pinentry-curses
+    tree-sitter
     alacritty
     vimgolf
-    tree-sitter
-    tmux-sessionizer
+    gnupg
     tmux
     git
-    gnupg
-    pinentry-curses
 
     # C
-    gcc
-    gdb
     binutils
-    gnumake
     autoconf
     valgrind
+    gnumake
     qemu # RISC-V/other archs
+    gcc
+    gdb
 
     # rust
-    rustc
-    rustfmt
     rust-analyzer
+    rustfmt
     cargo
+    rustc
 
     # Python
     python3
@@ -47,8 +47,8 @@
     bc
 
     # Writing docs
-    typst
     marktext
+    typst
   ];
 
   programs.neovim = {
