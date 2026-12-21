@@ -1,5 +1,28 @@
 { config, lib, pkgs, ... }:
 
+let
+  tmux-sessionizer = pkgs.stdenvNoCC.mkDerivation {
+    pname = "tmux-sessionizer";
+    version = "0.1.0";
+
+    src = pkgs.fetchFromGitHub {
+      hash  = "sha256-4QGlq/cLbed7AZhQ3R1yH+44gmgp9gSzbiQft8X5NwU=";
+      rev   = "7edf8211e36368c29ffc0d2c6d5d2d350b4d729b";
+      repo  = "tmux-sessionizer";
+      owner = "theprimeagen";
+    };
+
+    nativeBuildInputs = [ pkgs.makeWrapper ];
+
+    installPhase = ''
+      install -Dm755 tmux-sessionizer $out/bin/tmux-sessionizer
+      wrapProgram $out/bin/tmux-sessionizer \
+        --prefix PATH : ${lib.makeBinPath (with pkgs; [
+          tmux fzf findutils coreutils gnugrep gnused procps bash
+        ])}
+    '';
+  };
+in
 {
   environment.systemPackages = with pkgs; [
     # Docs
