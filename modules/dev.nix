@@ -38,6 +38,7 @@ in
     gnupg
     tmux
     git
+    xxd
 
     # C
     binutils
